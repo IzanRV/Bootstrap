@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Actividad 3.8 - Bootstrap Repaso</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Estilos propios -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+  <div class="container">
+    <a class="navbar-brand" href="#">DIW Bootstrap</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#menu" aria-label="Abrir menú de navegación">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+        <li class="nav-item"><a class="nav-link" href="#equipo">Equipo</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="hero text-center text-white">
+  <div class="container">
+    <h1 class="display-4">Proyecto Bootstrap</h1>
+    <p class="lead">Actividad 3.8 – Repaso Final</p>
+    <a href="#servicios" class="btn btn-light btn-lg">Ver más</a>
+  </div>
+</header>
+
+<section id="servicios" class="container my-5">
+  <h2 class="text-center mb-4">Servicios</h2>
+
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card h-100 shadow">
+        <div class="card-body">
+          <h5 class="card-title">Diseño Responsive</h5>
+          <p class="card-text">Adaptación completa a móvil, tablet y escritorio.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100 shadow">
+        <div class="card-body">
+          <h5 class="card-title">Accesibilidad</h5>
+          <p class="card-text">Contraste adecuado y estructura semántica.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100 shadow">
+        <div class="card-body">
+          <h5 class="card-title">Bootstrap 5</h5>
+          <p class="card-text">Uso de componentes modernos y grid system.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="equipo" class="bg-light py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Equipo</h2>
+
+    <div class="row">
+      <div class="col-md-6">
+        <p>
+          Este proyecto ha sido desarrollado como práctica individual
+          para la asignatura de Desarrollo de Interfaces Web.
+        </p>
+      </div>
+
+      <div class="col-md-6">
+        <div class="alert alert-success" role="alert">
+          Proyecto evaluado con criterios de accesibilidad y diseño.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" class="container my-5">
+  <h2 class="text-center mb-4">Contacto</h2>
+
+  <form class="row g-3">
+    <div class="col-md-6">
+      <label for="nombre" class="form-label">Nombre</label>
+      <input type="text" id="nombre" class="form-control" required>
+    </div>
+
+    <div class="col-md-6">
+      <label for="email" class="form-label">Email</label>
+      <input type="email" id="email" class="form-control" required>
+    </div>
+
+    <div class="col-12">
+      <label for="mensaje" class="form-label">Mensaje</label>
+      <textarea id="mensaje" class="form-control" rows="4"></textarea>
+    </div>
+
+    <div class="col-12 text-center">
+      <button class="btn btn-primary">Enviar</button>
+    </div>
+  </form>
+</section>
+
+<footer class="bg-dark text-white text-center py-3">
+  <p>Actividad 3.8 – Desarrollo de Interfaces Web</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

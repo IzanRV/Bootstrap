@@ -1,0 +1,13 @@
+:root {
+    --bs-primary: #4a148c;
+  }
+  
+  .hero {
+    background: linear-gradient(135deg, #4a148c, #7b1fa2);
+    padding: 100px 0;
+  }
+  
+  footer {
+    font-size: 0.9rem;
+  }
+  
